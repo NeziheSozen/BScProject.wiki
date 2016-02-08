@@ -18,4 +18,7 @@ Yukarıda sayılan maddelerin hücreler üzerine uygulanması örneği aşağıd
 
 ![](https://github.com/NeziheSozen/BScProject/blob/master/images/NaSch.png)
 
+NaSch modeline göre “randomisation rule”, insan davranışları ya da çeşitli harici durumlar nedeniyle oluşan doğal hız dalgalanmalarını yakalar. Bu kural, sürücülerin
 
+fren yapamsındaki tepkisini ortaya koymaktadır ve gecikmeli hızlanmayı tanımlamaktadır.
+Trafik benzetimlerinde genellikle şehir trafiğinin rasgele dağıtım olasılığı p=0.5 alınırken, otoban/anayol trafiğinin rasgele dağıtım olasılığı p=0.3 alınmaktadır.
