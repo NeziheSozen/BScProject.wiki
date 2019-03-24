@@ -162,3 +162,15 @@ Burada “dst” ile kopyalanacak verinin hedefi, “src” ile kopyalanacak ver
 * cudaMemcpyHostToDevice (CPU->GPU)
 *  cudaMemcpyDeviceToHost (GPU->CPU)
 *  cudaMemcpyDeviceToDevice(GPU->GPU)
+
+Kaynaklar
+
+1. “CUDA Teknolojisi” http://www.hwa.com.tr/nvidia/wpcontent/uploads/2013/08/cuda_teknolojisi_3.jpg
+2. NVIDIA,(2012) “NVIDIA CUDA C Programming Guide Version 4.2”
+3. AKÇAY, M., ŞEN, B., ORAK, İ.M., ÇELİK,A. (2011), “Paralel Hesaplama ve CUDA”, 6. Uluslar arası İleri Teknolojiler Sempozyumu (İATS’11)
+4. KIRK, D. ve HWU, W.W. (2010) “Programming Massively Parallel Processor”, Morgan Kaufmann Publishers
+5. BRADLEY, T. (2010) ,“Advanced CUDA Optimization:1-Introduction”, NVIDIA Corporotion
+6. “Introduction to CUDA 5.0” http://www.3dgep.com/introduction-to-cuda-5-0/
+7. “Constant Memory in CUDA” , http://cuda-programming.blogspot.com.tr/2013/01/what-is-constant-memory-in-cuda.html
+8. SANDERS, J. ,KANDROT, E. (2010) “CUDA by Example:An Introduction to General-Purpose GPU Programming”, NVIDIA Corporotion
+
